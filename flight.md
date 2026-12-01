@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: bare
 nav_exclude: true
 ---
 
@@ -10,8 +10,22 @@ nav_exclude: true
 # FLight: A Mechanised Semantics for a Subset of Fortran
 {: style="font-size: 1.7em; font-weight: 700;"}
 
+FLight is a formalised core subset of Fortran 90 and Fortran 2023, 
+taking Fortran 2023 as the ground truth for
+the features the two standards share.
+
+We have formalised the syntax and semantics in the [Ott tool](https://github.com/ott-lang/ott), from which is generated corresponding definitions in the [Rocq](https://rocq-prover.org/) interactive theorem prover. We implemented a reference interpreter in Rocq that we prove sound and complete with respect to the extracted semantics.
+The reference implementation is obtained by extraction
+to OCaml and linked with an FLight parser. On a test suite of FLight programs, the implementation agrees with
+five modern Fortran compilers. We intend FLight to serve as the core from which a verified Fortran compiler
+and other tooling can be built and verified, shoring up the foundations of modern scientific computing.
+
 * [Read the paper](assets/oopsla26-preprint.pdf)
 
-* [Artefact](https://github.com/plas4sci/FLight-Artefact)
+* [Download the reference interpreter](https://github.com/plas4sci/FLight-Artefact)
+
+**Help wanted** We are seeking Fortran users to take part in a survey, in 2027, 
+on  particulars of Fortran semantics and intepretation of the standard. We would
+appreciate all levels of Fortran experience:
 
 * [Fortran User Survey Signup](https://docs.google.com/forms/d/e/1FAIpQLSdSoMUCX4fjo3fEkO0lXWj1OMn5RaGPTMykVNWTRMU6qvwycg/viewform?usp=publish-editor)
