@@ -16,7 +16,7 @@ the features the two standards share. We intend FLight to serve as the core
 from which a verified Fortran compiler
 and other tooling can be built and verified, shoring up the foundations of modern scientific computing.
 
-The project is a work in progress
+The project is a **work in progress**,
 and we currently have a *version 1* specification (see the [preprint](assets/oopsla26-preprint.pdf) below).
 
 The project is a collaboration
@@ -31,7 +31,7 @@ five modern Fortran compilers.
 
 * [Download the reference interpreter](https://github.com/plas4sci/FLight-Artefact)
 
-<span style='color:#a00'>**Help wanted**</a> We are seeking Fortran users to take part in a survey, in 2027, 
+<span style='color:#a00'>**Help wanted**</span> We are seeking Fortran users to take part in a survey, in 2027, 
 on  particulars of Fortran semantics and intepretation of the standard. We would
 appreciate all levels of Fortran experience:
 
