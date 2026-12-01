@@ -7,7 +7,7 @@ nav_exclude: true
 .page-content p, .page-content li { text-align: justify; }
 </style>
 
-# FLight: A Mechanised Semantics for a Subset of Fortran
+# ![Fortran logo](assets/fortran-logo.png){: style="height: 1.2em; vertical-align: middle; margin-right: 0.3em;"} FLight: A Mechanised Semantics for a Subset of Fortran
 {: style="font-size: 1.7em; font-weight: 700;"}
 
 FLight is a formalised core subset of Fortran 90 and Fortran 2023, 
