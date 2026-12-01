@@ -31,7 +31,7 @@ five modern Fortran compilers.
 
 * [Download the reference interpreter](https://github.com/plas4sci/FLight-Artefact)
 
-**Help wanted** We are seeking Fortran users to take part in a survey, in 2027, 
+<span style='color:#a00'>**Help wanted**</a> We are seeking Fortran users to take part in a survey, in 2027, 
 on  particulars of Fortran semantics and intepretation of the standard. We would
 appreciate all levels of Fortran experience:
 
